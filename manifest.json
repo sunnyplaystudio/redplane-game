@@ -18,5 +18,12 @@
       "sizes": "512x512",
       "type": "image/png"
     }
-  ]
+  ],
+  "dir": "ltr",
+  "orientation": "natural",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "scope": "./"
 }
